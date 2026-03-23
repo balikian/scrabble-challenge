@@ -4,7 +4,7 @@ Building a scrabble word finder
 Setup:
 
 Clone the repository to folder
-In a terminal, cd to that folder
+In a terminal, cd to that [folder]/scrabble-challenge
 run: node scrabble.js
 
 1. Enter the letter tiles of a possible rack (1-7 tiles).
