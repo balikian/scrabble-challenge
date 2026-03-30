@@ -3,6 +3,8 @@ Building a scrabble word finder
 
 Setup:
 
+Download and install Node: https://nodejs.org/en/download
+
 Clone the repository to folder
 In a terminal, cd to that [folder]/scrabble-challenge
 run: node scrabble.js
